@@ -1,0 +1,140 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0px
+}
+body{
+    background-color: #080808;
+    padding: 40px 28px;
+    height: 100dvh;
+}
+.container{
+    height: 100%;
+    background: #f3f3f3 url(../assets/background.svg) center / cover;
+}
+.container__info, .container__inner{
+    display: grid;
+    position: relative;
+    height: 100%;
+    overflow-y: auto;
+    place-content: center;
+    place-items: center;
+    gap: 3dvh;
+}
+.container__info{
+    grid-template-columns: repeat(3, auto);
+}
+.container__inner{
+    grid-template-columns: 90%;
+}
+.back{
+    position: absolute;
+    top: 2dvh;
+    left: 2dvh;
+    width: 6dvh;
+    background: transparent;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+.back:hover{
+    transform: scale(1.1);
+}
+.back:active{
+    transform: scale(0.9);
+}
+.back__icon{
+    width: 100%;
+}
+.about, .info, .skill, .heading, .project__card, .social__card{
+    padding: 3dvh;
+    background-color: #080808;
+    border-radius: 2dvh;
+}
+.about{
+    grid-row: span 2;
+    text-align: center;
+}
+.about__picture{
+    height: 40dvh;
+    margin: 3dvh 0;
+}
+.skill{
+    grid-column: span 2;
+}
+.avatar{
+    width: 30dvh;
+    aspect-ratio: 1 / 1;
+    background: #ffffff url(../assets/avatar.svg) center / cover;
+    border: 4dvh solid #080808;
+    border-radius: 50%;
+}
+.about__text, .about__caption, .info__text, .heading__text{
+    font: 3dvh Arial, sans-serif;
+    color: #f3f3f3;
+}
+.skill__text, .project__text, .social__text{
+    font: 4dvh Arial, sans-serif;
+    color: #f3f3f3;
+    overflow-wrap: anywhere;
+}
+.heading, .project__card, .social__card{
+    width: 100%;
+    text-align: center;
+}
+.project__picture, .social__picture{
+    width: 100%;
+    height: 50dvh;
+    object-fit: cover;
+}
+.project__picture{
+    width: auto;
+    max-width: 100%;
+}
+.project__picture, .project__mobile{
+    border: 7px solid #014259;
+}
+.project__mobile{
+    display: none;
+}
+.social__link{
+    color: inherit;
+    text-decoration: none;
+}
+.social__link:hover{
+    text-decoration: underline;
+}
+
+@media (max-width: 766px){
+    body{
+        padding: 3dvw;
+    }
+    .container__info{
+        grid-template-columns: 90%;
+    }
+    .container__info, .container__inner{
+        place-content: start center;
+        padding: 12dvw 0 3dvw;
+    }
+    .about, .skill{
+        grid-row: auto;
+        grid-column: auto;
+    }
+    .avatar{
+        order: -1;
+    }
+    .about__text, .about__caption, .info__text, .heading__text, .skill__text, .project__text, .social__text{
+        font-size: 4dvw;
+    }
+    .about__picture, .social__picture{
+        width: 80%;
+        height: auto;
+    }
+    .project__picture{
+        display: none;
+    }
+    .project__mobile{
+        display: block;
+        width: 80%;
+    }
+}

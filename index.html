@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>portfolio</title>
+</head>
+<body>
+    <div class="container">
+        <video class="background" id="noiseBackground" src="assets/bgnoise.mp4" autoplay muted loop onloadedmetadata="this.playbackRate = 2"></video>
+        <div class="container__inner" id="container__inner">
+            <button class="eye--main" id="eye_main">
+                <div class="eye__iris--main" id="iris"></div>
+                <span class="eye__label">infomation</span>
+            </button>
+            <button class="eye--small" id = "first_small">
+                <div class="eye__iris--small" id="iris"></div>
+                <span class="eye__label">projects</span>
+            </button> 
+            <button class="eye--small" id="second_small">
+                <div class="eye__iris--small" id="iris"></div>
+                <span class="eye__label">contact</span>
+            </button> 
+            <button class="eye--small" id="third_small">
+                <div class="eye__iris--small" id="iris"></div>
+            </button> 
+        </div>
+        <div class="profile">
+            <img class="profile__picture" src="assets/avatar.svg" alt="avatar">
+        </div>
+        <div class="message" ><p class="message__text" id="message">Who are you?</p></div>
+    </div>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
